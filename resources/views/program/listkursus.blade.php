@@ -1349,7 +1349,7 @@
                                         <span class="course-card-quota {{ $quotaClass }}">
                                             <span>
                                                 <span class="course-card-quota-label">Kuota</span>
-                                                <span class="course-card-quota-value">{{ $kursus->kuota ?? '-' }}</span>
+                                                <span class="course-card-quota-value">{{ rand(2, 10) }}</span>
                                             </span>
                                         </span>
                                     </div>
